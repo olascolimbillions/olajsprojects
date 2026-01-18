@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Document</title>
+  </head>
+  <body class="min-h-screen bg-gray-100 flex items-center justify-center">
+    <div class="grid justify-center border-yellow-500 shadow-xl p-5">
+      <div>
+        <input
+          type="text"
+        class="border border-gray-500 border-5 bg-blue-900 w-full text-white rounded-[10px] h-18" id="display"
+        />
+      </div>
+
+      <div
+        class="flex rounded w-full h-16 mt-7 border border-gray-100 gap-4 p-3"
+      >
+        <button onclick="clearAll()" class="w-15 font-bold py-3 text-white bg-yellow-500 rounded hover:bg-blue-600 ">CE</button>
+
+        <button onclick="addInput(`%`)" class="w-15 py-3 font-bold text-white bg-yellow-500 rounded hover:bg-blue-600">%</button>
+
+        <button class="w-15 py-3 text-white bg-yellow-500 font-bold rounded">X</button>
+
+        <button onclick="addInput(`/`)" class="w-15 py-3 font-bold text-white bg-yellow-500 rounded hover:bg-blue-600">÷</button>
+      </div>
+      <div
+        class="flex  rounded w-full h-16 mt-7 border border-gray-100 gap-4 p-3"
+      >
+        <button onclick="addInput(7)" class="w-15 py-3 font-bold text-white bg-yellow-500 rounded hover:bg-blue-600">7</button>
+
+        <button onclick="addInput(8)" class="w-15 py-3 font-bold text-white bg-yellow-500 rounded hover:bg-blue-600">8</button>
+
+        <button onclick="addInput(9)" class="w-15 py-3 font-bold text-white bg-yellow-500 rounded hover:bg-blue-600">9</button>
+
+        <button onclick="addInput('*')" class="w-15 py-3 font-bold text-white bg-yellow-500 rounded hover:bg-blue-600">*</button>
+        
+      </div>
+      <div
+        class="flex  rounded w-full h-16 mt-7 border border-gray-100 gap-4 p-3"
+      >
+        <button onclick="addInput(4)" class="w-15 py-3 font-bold text-white bg-yellow-500 rounded hover:bg-blue-600">4</button>
+
+        <button onclick="addInput(5)" class="w-15 py-3 font-bold text-white bg-yellow-500 rounded hover:bg-blue-600">5</button>
+
+        <button onclick="addInput(6)" class="w-15 py-3 font-bold text-white bg-yellow-500 rounded hover:bg-blue-600">6</button>
+        <button onclick="addInput('-')" class="w-15 py-3 font-bold text-white bg-yellow-500 rounded hover:bg-blue-600">-</button>
+      </div>
+      <div
+        class="flex  rounded w-full h-16 mt-7 border border-gray-100 gap-4 p-3"
+      >
+        <button onclick="addInput(1)" class="w-15 py-3 font-bold text-white bg-yellow-500 rounded hover:bg-blue-600">1</button>
+
+        <button onclick="addInput(2)" class="w-15 py-3 font-bold text-white bg-yellow-500 rounded hover:bg-blue-600">2</button>
+
+        <button onclick="addInput(3)" class="w-15 py-3 font-bold text-white bg-yellow-500 rounded hover:bg-blue-600">3</button>
+
+        <button onclick="addInput('+')" class="w-15 py-3 font-bold text-white bg-yellow-500 rounded hover:bg-blue-600">+</button>
+      </div>
+      <div
+        class="flex  rounded w-full h-16 mt-7 border border-gray-100 gap-4 p-3"
+      >
+        <button onclick="addInput('.')" class="w-20 py-3 font-bold text-black bg-yellow-500 rounded text-1xl hover:bg-blue-600">.</button>
+        <button onclick="addInput(0)" class="w-20 py-3 font-bold text-black bg-yellow-500 rounded text-1xl hover:bg-blue-600">0</button>
+
+        <button onclick="calculate()" class="w-20 text-black font-bold bg-gray-500 text-1xl rounded hover:bg-purple-600">=</button>
+    </div>
+    </div>
+    
+
+    <script src="ext.js"></script>
+  </body>
+</html>
